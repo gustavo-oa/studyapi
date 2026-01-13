@@ -2,9 +2,11 @@ using MediatR;
 using StudyApi.Application.Abstractions.Repositories;
 using StudyApi.Application.Users.Models;
 using StudyApi.Domain.Entities;
+using BCrypt.Net;
 using System;
 using System.Threading;
 using System.Threading.Tasks;
+
 
 namespace StudyApi.Application.Users.Commands
 {
@@ -12,7 +14,6 @@ namespace StudyApi.Application.Users.Commands
     {
         private readonly IUserRepository _repo;
 
-        // ✅ Construtor recebe IUserRepository via injeção de dependência
         public CreateUserHandler(IUserRepository repo)
         {
             _repo = repo;
@@ -20,38 +21,35 @@ namespace StudyApi.Application.Users.Commands
 
         public async Task<UserDto> Handle(CreateUserCommand request, CancellationToken cancellationToken)
         {
-            // ✅ Verifica se já existe usuário com mesmo email
+            // Verifica se já existe usuário com mesmo email
             var existing = await _repo.GetByEmailAsync(request.Email, cancellationToken);
             if (existing != null)
                 throw new InvalidOperationException("Já existe um usuário com esse email.");
 
-            // ✅ Cria usuário
-            var entity = new User
-            {
-                Id = Guid.NewGuid(),
-                Nome = request.Nome,
-                Email = request.Email,
-                SenhaHash = HashPassword(request.Password), // gera hash da senha
-                IsActive = true,
-                CreateDate = DateTime.UtcNow,
-                UpdateDate = DateTime.UtcNow
-            };
+            // Cria usuário usando o construtor da entidade Domain
+            var entity = new User(
+                request.Nome,
+                request.Email,
+                HashPassword(request.Password)
+            );
 
-            // ✅ Salva no banco
+            // Salva no banco
             var id = await _repo.CreateAsync(entity, cancellationToken);
-            entity.Id = id;
 
-            // ✅ Retorna DTO
-            return new UserDto(entity.Id, entity.Nome, entity.Email, entity.CreateDate, entity.UpdateDate);
+            // Retorna DTO
+            return new UserDto(
+                entity.Id,
+                entity.Nome,
+                entity.Email,
+                entity.IsActive,
+                entity.CreateDate,
+                entity.UpdateDate
+            );
         }
 
-        // 🔒 Método privado para gerar hash da senha
         private static string HashPassword(string password)
         {
-            using var sha = System.Security.Cryptography.SHA256.Create();
-            var bytes = System.Text.Encoding.UTF8.GetBytes(password);
-            var hash = sha.ComputeHash(bytes);
-            return Convert.ToHexString(hash);
+            return BCrypt.Net.BCrypt.HashPassword(password);
         }
     }
 }

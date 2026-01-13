@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "ROR9kIfsrP4=",
+  "dgSpecHash": "P1PH8EB1jRY=",
   "success": true,
-  "projectFilePath": "C:\\Windows\\System32\\studyapi\\StudyApi\\StudyApi.Application\\StudyApi.Application.csproj",
+  "projectFilePath": "C:\\Users\\Vinicius\\Documents\\StudyApi\\StudyApi.Application\\StudyApi.Application.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\Vinicius\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\Vinicius\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
     "C:\\Users\\Vinicius\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
     "C:\\Users\\Vinicius\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"

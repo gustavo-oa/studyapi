@@ -21,3 +21,15 @@ C:\Windows\System32\studyapi\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.
 C:\Windows\System32\studyapi\StudyApi\StudyApi.Domain\obj\Debug\net8.0\refint\StudyApi.Domain.dll
 C:\Windows\System32\studyapi\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.pdb
 C:\Windows\System32\studyapi\StudyApi\StudyApi.Domain\obj\Debug\net8.0\ref\StudyApi.Domain.dll
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\bin\Debug\net8.0\StudyApi.Domain.deps.json
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\bin\Debug\net8.0\StudyApi.Domain.dll
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\bin\Debug\net8.0\StudyApi.Domain.pdb
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.AssemblyInfoInputs.cache
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.AssemblyInfo.cs
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.sourcelink.json
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.dll
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\refint\StudyApi.Domain.dll
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\StudyApi.Domain.pdb
+C:\Users\Vinicius\Documents\StudyApi\StudyApi.Domain\obj\Debug\net8.0\ref\StudyApi.Domain.dll
